@@ -1,0 +1,131 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  min-height: 100vh;
+  padding: 20px;
+  color: #333;
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.form, .acoes {
+  text-align: center;
+  margin-bottom: 15px;
+    
+}
+
+input, button {
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+ 
+ 
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+#resultado {
+  margin-top: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.linha-aluno {
+  display: flex;
+  justify-content: center; /* centraliza horizontalmente */
+  align-items: center; /* alinha verticalmente */
+  gap: 15px; /* espaço entre nome e botões */
+  margin: 8px 0;
+}
+
+.info-aluno {
+  min-width: 200px; /* garante espaço fixo para o nome */
+  text-align: right;
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-editar {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-remover {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-editar:hover {
+  background-color: #0056b3;
+}
+
+.btn-remover:hover {
+  background-color: #a71d2a;
+}
+
+
+
+
+
+.graficos {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.grafico-item {
+  text-align: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  width: 400px; /* mantém todos iguais */
+  height: auto; /* define altura fixa */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 2rem;
+  
+}
+
+.grafico-item canvas {
+  width: 100% !important; /* força o canvas a ocupar toda a largura do card */
+  height: 300px !important; /* padroniza altura */
+  
+}
+

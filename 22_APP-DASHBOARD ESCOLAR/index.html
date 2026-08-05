@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Escolar</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="script.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    
+       <div class="container">
+
+            <h1>Dashboard Escolar</h1>
+
+            <div class="form">
+                    <input type="text" id="nome" placeholder="Nome do aluno">
+                    <input type="number" id="nota" placeholder="Nota do aluno">
+                    <button onclick="adicionarAluno()">Adicionar Aluno</button>
+                    <button onclick="mostrarAlunos()">Mostrar Alunos</button>
+
+            
+            <div class="acoes">
+                    <button onclick="ordenarPorNota()">Ordenar por Nota</button>
+                    <button onclick="ordenarPorNome()">Ordenar por Nome</button>
+                    <input type="number" id="notaMinima" placeholder="Nota mínima">
+                    <button onclick="filtrarPorNotaInput()">Filtrar</button>
+            </div>
+
+            <div id="resultado"></div>
+
+                <div class="graficos">
+                        <div class="grafico-item">
+                        <h2>Gráfico de Barras</h2>
+                        <canvas id="graficoNotas" width="400" height="200"></canvas>
+                        </div>
+
+                        <div class="grafico-item">
+                        <h2>Gráfico de Pizza</h2>
+                        <canvas id="graficoPizza" width="400" height="200"></canvas>
+                        </div>
+
+                        <div class="grafico-item">
+                        <h2>Gráfico de Linha</h2>
+                        <canvas id="graficoLinha" width="400" height="200"></canvas>
+                        </div>
+                 </div>
+
+       </div>
+
+</body>
+</html>
